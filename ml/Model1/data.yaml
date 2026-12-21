@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['ball']
+
+roboflow:
+  workspace: sp12
+  project: ball-tracking-ep61l-4scep-qgyhj
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/sp12/ball-tracking-ep61l-4scep-qgyhj/1

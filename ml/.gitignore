@@ -1,0 +1,34 @@
+# Datasets (too large for git - download from Roboflow / Kaggle, see README)
+Model1/train/
+Model1/valid/
+Model1/test/
+Model2/train/
+Model2/valid/
+Model2/test/
+training/*/dataset/
+training/extracted_frames/
+*.zip
+
+# Model weights (best.pt is ~400 MB, over GitHub's 100 MB limit)
+*.pt
+*.onnx
+*.engine
+
+# Training run artefacts (keep only args.yaml + results.csv)
+training/*/runs/*/weights/
+training/*/runs/**/*.jpg
+training/*/runs/**/*.png
+training/*/train_log.txt
+
+# Inference inputs/outputs
+uploads/
+outputs/
+*.mp4
+*.mov
+*.avi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
