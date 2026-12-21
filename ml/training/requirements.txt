@@ -1,0 +1,9 @@
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+kagglehub>=0.1.0
+PyYAML>=6.0
+numpy>=1.24.0
+filterpy>=1.4.5
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
